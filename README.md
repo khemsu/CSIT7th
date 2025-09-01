@@ -1,2 +1,2 @@
-# CSIT6th
+# CSIT7th
 Practical Exam
